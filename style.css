@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f3f4ee;   
+  color: #0f3d2e;              
+}
+
+.navbar {
+  background-color: #1e4d3c;
+  color: white;
+  padding: 12px 24px;
+  display: flex;                    
+  justify-content: space-between;   
+  align-items: center;              
+}
+
+.logo {
+  margin: 0;
+  font-size: 28px;
+}
+
+.portal-text {
+  font-size: 18px;
+}
+
+.container {
+  padding: 30px 50px;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 40px;
+}
+
+.welcome-text {
+  margin-top: 5px;
+  margin-bottom: 25px;
+  font-size: 22px;
+}
+
+.cards {
+  display: flex;     
+  gap: 15px;         
+  margin-bottom: 25px;
+}
+
+.card {
+  flex: 1;                 
+  padding: 15px 20px;
+  border-radius: 10px;     
+}
+
+.card-green {
+  background-color: #c4e8d5;
+}
+
+.card-orange {
+  background-color: #f8d5bf;
+}
+
+.card-purple {
+  background-color: #dcd8f5;
+}
+
+.card-title {
+  margin: 0;
+  font-size: 22px;
+}
+
+.card-number {
+  margin: 5px 0 0 0;
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.tasks-box {
+  background-color: white;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.tasks-title {
+  margin: 0 0 15px 0;
+  font-size: 24px;
+}
+
+.tasks-table {
+  width: 100%;
+  border-collapse: collapse;   
+}
+
+.tasks-table th {
+  background-color: #e3f4e7;   
+  text-align: left;
+  padding: 10px 15px;
+  font-size: 18px;
+}
+
+.tasks-table td {
+  padding: 10px 15px;
+  font-size: 18px;
+  border-bottom: 1px solid #cccccc;   
+}
